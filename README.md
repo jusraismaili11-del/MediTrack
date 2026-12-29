@@ -1,19 +1,18 @@
 # MediTrack
 
-MediTrack is a Windows desktop app for the medicines you keep at home. It warns you when a medicine has expired, is about to expire or is running low, and it keeps a history of the doses you took.
+MediTrack is a Windows desktop app for the medicines you keep at home. It warns you when a medicine has expired, expires soon or is running low.
 
-![Dashboard](docs/images/dashboard.png)
+![Medicines](docs/images/medicines.png)
 
 ## Features
 
 - Add, view, edit and delete medicines
-- Search, filter by category and status, and sort
+- Search by name and filter by category and status
 - Dashboard with totals and urgent medicines
-- Record doses, with automatic stock and a searchable history
-- Charts and a text report
-- CSV import and export
-- Light and dark theme
-- Automatic saving with a backup file
+- Dose history
+- Chart of medicines per category
+- CSV export
+- Automatic saving in a JSON file
 
 ## Run the project
 

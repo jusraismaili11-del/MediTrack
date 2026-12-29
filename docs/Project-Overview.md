@@ -5,38 +5,26 @@
 
 ## Purpose
 
-Many homes have a box of medicines that nobody checks. Some have expired, and others run out when they are needed. MediTrack keeps the list in one place and shows what needs attention.
-
-MediTrack only keeps a list. It does not give medical advice.
+Many homes have a box of medicines that nobody checks. Some have expired, and others run out when they are needed. MediTrack keeps the list in one place and shows what needs attention. It does not give medical advice.
 
 ## Main features
 
-| Feature | What it does |
+| Tab | What it does |
 |---|---|
-| Dashboard | Shows totals for all, expired, expiring and low medicines, and lists the urgent ones |
-| Medicines | Add, view, edit, delete, search, filter and sort |
-| Take dose | Records a dose and lowers the stock. Expired medicines are refused |
-| Dose history | Shows past doses, with search and a date range |
-| Reports | Two charts and a text report |
-| Import and export | Reads and writes CSV files that work with Excel |
-| Themes | Light and dark. The choice is remembered |
-| Help and about | Short instructions inside the app |
+| Dashboard | Shows totals and the medicines that need attention |
+| Medicines | Add, view, edit, delete, search, filter, take one, export to CSV |
+| Dose history | Shows which medicines were taken and when |
+| Reports | Chart of medicines per category |
+| About | Short help and information |
 
 ## When does the app warn?
 
 - **Expired:** the expiry date is before today.
 - **Expiring soon:** the expiry date is within the next 30 days.
-- **Low stock:** the quantity is at or below the minimum the user set for that medicine.
+- **Low stock:** the quantity is at or below the minimum set for that medicine.
 
 ## System description
 
-The app has three layers. Each layer only talks to the one below it.
+The code is separated into classes with one job each. The forms show the data, `MedicineService` contains the logic, and `DataStore` loads and saves the file.
 
-```mermaid
-flowchart TD
-    A["Screens (Forms, Pages, UI)"] --> B["Logic (Services)"]
-    B --> C["Data (JSON and CSV)"]
-    C --> D[("data.json")]
-```
-
-The data is saved on the user's computer in `%LocalAppData%\MediTrack\data.json`.
+The data is saved in `%LocalAppData%\MediTrackShort\data.json`.
